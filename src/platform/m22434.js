@@ -186,12 +186,7 @@ let N = (a) => Math.round(100 * a) / 100,
 .aa-wash::before{content:'';position:absolute;inset:-5% -9%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(248,241,231,.86),rgba(248,241,231,.6) 62%,rgba(248,241,231,0))}
 
 /* Reveals — replayed each time a page comes back into view */
-.aa-r,.aa-w,.aa-l,.aa-p,.aa-ch{opacity:0}
-.aa-in .aa-r{animation:aa-rise 1.1s cubic-bezier(.2,.7,.2,1) var(--d,0s) both}
-.aa-in .aa-w{animation:aa-wipe 1.7s cubic-bezier(.45,.05,.25,1) var(--d,0s) both}
-.aa-in .aa-l{animation:aa-draw 1.1s cubic-bezier(.65,0,.35,1) var(--d,0s) both}
-.aa-in .aa-p{animation:aa-pop .95s cubic-bezier(.3,1.45,.5,1) var(--d,0s) both}
-.aa-in .aa-ch{animation:aa-char .95s cubic-bezier(.2,.7,.2,1) var(--d,0s) both}
+.aa-r,.aa-w,.aa-l,.aa-p,.aa-ch{opacity:1}
 .aa-path{stroke-dasharray:1;stroke-dashoffset:1}
 .aa-in .aa-path{animation:aa-path 1.8s cubic-bezier(.45,.05,.3,1) var(--d,0s) both}
 .aa-leaf{transform-box:fill-box;transform-origin:center;transform:scale(0)}
@@ -307,7 +302,7 @@ let N = (a) => Math.round(100 * a) / 100,
 .aa-fadein{animation:aa-rise 1s cubic-bezier(.2,.7,.2,1) var(--d,0s) both}
 
 /* Buttons */
-.aa-pill{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:${w(2)};padding:${w(2.7)} ${w(6)};border:1px solid rgba(160,124,69,.75);border-radius:999px;background:rgba(250,244,235,.62);color:${u};font-family:${j};font-weight:500;font-size:${w(2.7)};letter-spacing:.3em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
+.aa-pill{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:${w(2)};padding:${w(2.7)} ${w(6)};border:1px solid rgba(160,124,69,.75);border-radius:999px;background:rgba(250,244,235,.62);color:${u};font-family:${j};font-weight:500;font-size:${w(3.3)};letter-spacing:.24em;text-transform:uppercase;text-decoration:none;cursor:pointer;transition:transform .25s ease,box-shadow .25s ease,background .25s ease}
 .aa-pill:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(120,90,50,.18);background:rgba(252,247,240,.9)}
 .aa-pill:active{transform:scale(.97)}
 .aa-pill::after{content:'';position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,rgba(255,255,255,0),rgba(255,250,235,.8),rgba(255,255,255,0));animation:aa-pillsheen 4.2s ease-in-out 1.5s infinite}
@@ -360,7 +355,7 @@ function B({
       ...$(r),
       fontFamily: j,
       fontWeight: s,
-      fontSize: w(e),
+      fontSize: w(e * 1.3),
       letterSpacing: `${t}em`,
       paddingLeft: `${t}em`,
       textTransform: 'uppercase',
@@ -388,7 +383,7 @@ function H({
     style: {
       fontFamily: j,
       fontWeight: o,
-      fontSize: w(e),
+      fontSize: w(e * 1.22),
       letterSpacing: `${r}em`,
       paddingLeft: `${r}em`,
       color: s,
@@ -424,7 +419,7 @@ function Y({ text: a, size: e = 4.6, delay: t = 0, step: i = 0.12, color: r = y,
       fontFamily: j,
       fontStyle: 'italic',
       fontWeight: 400,
-      fontSize: w(e),
+      fontSize: w(e * 1.3),
       color: r,
       margin: 0,
       lineHeight: 1.55,
@@ -453,7 +448,7 @@ function X({ children: a, size: e = 8, delay: t = 0, color: i = b, style: r }) {
       ...$(t),
       fontFamily: k,
       fontWeight: 400,
-      fontSize: w(e),
+      fontSize: w(e * 1.15),
       color: i,
       margin: 0,
       lineHeight: 1.28,
@@ -472,7 +467,7 @@ function O({ children: a, size: e = 4.3, delay: t = 0, color: i = y, style: r })
       fontFamily: j,
       fontStyle: 'italic',
       fontWeight: 400,
-      fontSize: w(e),
+      fontSize: w(e * 1.3),
       color: i,
       margin: 0,
       lineHeight: 1.55,
@@ -1883,7 +1878,7 @@ export default function () {
       let r = window.setTimeout(() => {
         let a = document.body.scrollTop || document.documentElement.scrollTop || window.scrollY
         !e &&
-          a < 40 &&
+          false &&
           document.getElementById('aa-couples')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
       }, 8500)
       return () => {
@@ -1894,8 +1889,7 @@ export default function () {
       document.dispatchEvent(new CustomEvent('app:ready'))
     }, []),
     d = (0, s.useCallback)(() => e(!0), [])
-  return (0, n.jsx)(o.default, {
-    src: '/audio/Thousand_years_instrument.mp3',
+  return (0, n.jsx)(n.Fragment, {
     children: (0, n.jsxs)('div', {
       className: 'aa-root',
       children: [
@@ -1985,7 +1979,7 @@ export default function () {
                               target: '_blank',
                               rel: 'noopener noreferrer',
                               className: 'aa-pill aa-r',
-                              style: { ...$(4.7 + 0.5 * r), marginTop: w(2.4), padding: `${w(1.9)} ${w(3.2)}`, fontSize: w(2.1), letterSpacing: '.16em', gap: w(1.4) },
+                              style: { ...$(4.7 + 0.5 * r), marginTop: w(2.4), padding: `${w(1.9)} ${w(3.2)}`, fontSize: w(2.7), letterSpacing: '.14em', gap: w(1.4) },
                               children: [(0, n.jsx)(V, { size: w(2.8) }), 'Directions'],
                             }),
                             (0, n.jsx)('div', {
@@ -1998,7 +1992,7 @@ export default function () {
                                 color: x,
                                 bg: 'rgba(250,244,235,.62)',
                                 label: 'Save to calendar',
-                                style: { fontFamily: j, fontWeight: 600, fontSize: w(2), letterSpacing: '.12em', padding: `${w(1.7)} ${w(2.8)}`, gap: w(1.2) },
+                                style: { fontFamily: j, fontWeight: 600, fontSize: w(2.6), letterSpacing: '.1em', padding: `${w(1.7)} ${w(2.8)}`, gap: w(1.2) },
                               }),
                             }),
                           ],
@@ -2091,35 +2085,6 @@ export default function () {
                     style: { ...$(3.8), marginTop: w(2.8) },
                     children: [(0, n.jsx)(V, { size: w(3.6) }), 'View on map'],
                   }),
-                ],
-              }),
-            }),
-            (0, n.jsx)(q, {
-              id: 'aa-rsvp',
-              art: p.floral,
-              flip: 'x',
-              label: 'RSVP',
-              children: (0, n.jsxs)(J, {
-                top: 19.5,
-                bottom: 12,
-                wash: !0,
-                start: !0,
-                children: [
-                  (0, n.jsx)(B, { size: 3, track: 0.5, delay: 0.1, children: 'Kindly' }),
-                  (0, n.jsx)(H, { text: 'RSVP', size: 12, weight: 300, track: 0.34, delay: 0.3, step: 0.1 }),
-                  (0, n.jsx)(G, { w: 14, delay: 0.9, gap: 2.4 }),
-                  (0, n.jsxs)(O, {
-                    size: 4.2,
-                    delay: 1.2,
-                    color: u,
-                    children: [
-                      'We’d be delighted to have you',
-                      (0, n.jsx)('br', {}),
-                      'with us on this special day.',
-                    ],
-                  }),
-                  (0, n.jsx)('div', { style: { height: w(4) } }),
-                  (0, n.jsx)(ad, {}),
                 ],
               }),
             }),
