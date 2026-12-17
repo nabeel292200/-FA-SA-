@@ -859,33 +859,6 @@ function ai({ onBegin: a, onDone: e }) {
             (0, n.jsxs)('div', {
               className: 'aa-pocket-copy',
               children: [
-                (0, n.jsxs)('p', {
-                  className: 'aa-cin',
-                  style: {
-                    ...$(1.1),
-                    fontFamily: j,
-                    fontWeight: 300,
-                    fontSize: w(12.5),
-                    color: u,
-                    margin: 0,
-                    lineHeight: 1.05,
-                    letterSpacing: '.04em',
-                  },
-                  children: [
-                    'FA',
-                    (0, n.jsx)('span', {
-                      style: {
-                        fontStyle: 'italic',
-                        fontSize: '.5em',
-                        color: b,
-                        margin: '0 .28em',
-                        verticalAlign: '.32em',
-                      },
-                      children: '&',
-                    }),
-                    'SA',
-                  ],
-                }),
                 (0, n.jsx)('div', {
                   className: 'aa-cin',
                   style: $(1.35),
@@ -900,12 +873,12 @@ function ai({ onBegin: a, onDone: e }) {
                     children: [
                       (0, n.jsx)('p', {
                         className: 'aa-pulse',
-                        style: d(2.6, 0.46, x),
+                        style: d(4.4, 0.4, x),
                         children: 'Tap to open',
                       }),
                       (0, n.jsx)('div', {
                         className: 'aa-bob',
-                        style: { fontSize: w(3), color: b, lineHeight: 1, marginTop: w(0.6) },
+                        style: { fontSize: w(4.2), color: b, lineHeight: 1, marginTop: w(0.8) },
                         children: '✦',
                       }),
                     ],
