@@ -1896,7 +1896,6 @@ export default function () {
         (0, n.jsx)('style', { children: L }),
         (0, n.jsx)(l.default, { slug: 'ghadiyali-wedding' }),
         !a && (0, n.jsx)(ai, { onBegin: r, onDone: d }),
-        (0, n.jsx)(_, {}),
         (0, n.jsxs)('main', {
           children: [
             (0, n.jsx)(q, {
